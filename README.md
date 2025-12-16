@@ -1,7 +1,7 @@
 # 🌍 Stayatra – Discover. Stay. Explore.
 
-**Stayatra** is a full-stack travel & stay listing web application inspired by Airbnb.  
-It allows users to explore accommodations, host their own stays, upload images, leave reviews, and view locations on an interactive map.
+**Stayatra** is a full-stack travel & stay listing web application.  
+It allows users to explore accommodations, host their own stays, upload images, leave reviews.
 
 ---
 
@@ -15,9 +15,7 @@ It allows users to explore accommodations, host their own stays, upload images, 
 ✔ User authentication (Register / Login / Logout)  
 ✔ Create, edit & delete stay listings  
 ✔ Image upload using **Cloudinary**  
-✔ Reviews with star ratings  
-✔ Interactive map for each stay  
-✔ Search & filter listings  
+✔ Reviews with star ratings   
 ✔ Secure sessions & protected routes  
 ✔ Flash messages for smooth user experience  
 
@@ -41,8 +39,7 @@ It allows users to explore accommodations, host their own stays, upload images, 
 
 ### Cloud & APIs
 - Cloudinary (Image storage & optimization)  
-- MapLibre / Mapbox (Maps integration)  
-
+ 
 ### Authentication & Security
 - Passport.js  
 - Express Session  
@@ -66,8 +63,8 @@ It allows users to explore accommodations, host their own stays, upload images, 
 ## 📁 Project Structure
 
 Stayatra/
-├──controllers/
-├──models/
+├── controllers/
+├── models/
 ├── routes/
 ├── views/
 ├── public/
@@ -81,4 +78,5 @@ Stayatra/
 
 ## 👨‍💻 Author
 **Shrey Barde**  
-GitHub: https://github.com/your-username
+GitHub: https://github.com/ShreyBarde
+
