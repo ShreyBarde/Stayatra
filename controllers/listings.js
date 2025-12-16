@@ -5,9 +5,10 @@ const ExpressError = require("../utils/ExpressError.js");
 
 // Function to handle the index route
 module.exports.index = wrapAsync(async (req,res) =>{
+    const query = req.query.query?.trim() || "";
    const allListings =  await Listing.find({});
     // render expects a view name relative to the `views` directory and without a leading slash
-    res.render("listings/index", { allListings });
+    res.render("listings/index", { allListings, query });
    
 });
 // Import the listing controller
