@@ -66,8 +66,8 @@ It allows users to explore accommodations, host their own stays, upload images, 
 ## 📁 Project Structure
 
 Stayatra/
-├── controllers/
-├── models/
+├──controllers/
+├──models/
 ├── routes/
 ├── views/
 ├── public/
@@ -75,3 +75,10 @@ Stayatra/
 ├── utils/
 ├── app.js
 └── package.json
+
+
+---
+
+## 👨‍💻 Author
+**Shrey Barde**  
+GitHub: https://github.com/your-username
